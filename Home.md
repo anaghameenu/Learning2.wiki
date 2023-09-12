@@ -1,8 +1,9 @@
-[heading 1](#heading-1)
-[heading 2](#heading-2)
+#Table of Contents
+1. [heading 1](#heading-1)
+2. [heading 2](#heading-2)
 
-# This is heading 1
-## This is heading 2
+# heading 1
+## heading 2
 ### This is heading 3
 Welcome to the Learning2 wiki!
 
