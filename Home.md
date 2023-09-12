@@ -1,0 +1,10 @@
+# This is heading 1
+## This is heading 2
+### This is heading 3
+Welcome to the Learning2 wiki!
+
+Name|Description|Random
+ ---|---|---
+Anagha|Content Writer|x
+Text 1|Text 2|y
+Text|Text|z
