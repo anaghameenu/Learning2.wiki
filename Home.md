@@ -8,3 +8,5 @@ Name|Description|Random
 Anagha|Content Writer|x
 Text 1|Text 2|y
 Text|Text|z
+
+[Email for queries](mailto:anagha@zennode.com)
