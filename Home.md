@@ -1,3 +1,6 @@
+[heading 1](#heading-1)
+[heading 2](#heading-2)
+
 # This is heading 1
 ## This is heading 2
 ### This is heading 3
